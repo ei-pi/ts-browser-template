@@ -18,6 +18,7 @@ function divide(a: number, b: number): number {
 ├─ src/
 │  ├─ scripts/       < Typescript code
 │  └─ style.css      < Stylesheet
+├─ tests/            < Vitest tests
 ├─ dist/             < Vite output
 ├─ index.html        < Main HTML file
 ├─ .gitignore
@@ -34,15 +35,16 @@ function divide(a: number, b: number): number {
 
 From `package.json`:
 
-- pnpm: 10.27.0
-- Oxlint: 1.37.0
-- dprint: 0.51.1
-- Typescript: 5.9.3
-- Vite: Rolldown Vite 7.3.0
+- Oxlint: 1.82.0
+- dprint: 0.57.4
+- Typescript: 7.0.2
+- Vite: 8.3.0
+- Vitest: 5.0.0
 
 ## package.json scripts
 
 - `dev`: Start a vite dev server on localhost (port 5173). [More info](https://vite.dev/guide/cli#dev-server)
+- `test`: Run the test suite with Vitest
 - `build`: Build the app using Vite. [More info](https://vite.dev/guide/cli#build)
 - `preview`: Use `vite preview` to preview the production build. [More info](https://vite.dev/guide/cli#vite-preview).
 - `lint`: Run Oxlint and dprint, but don't apply any fixes
