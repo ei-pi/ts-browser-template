@@ -9,6 +9,9 @@
     "promise"
   ],
   "categories": {},
+  "options": {
+    "reportUnusedDisableDirectives": "error"
+  },
   "rules": {
     // #region Default OxLint rules
     "constructor-super": "warn",
@@ -258,7 +261,7 @@
     "no-case-declarations": "warn",
     "no-constructor-return": "warn",
     "no-else-return": "warn",
-    "no-fallthrough": ["warn", { "commentPattern": null, "reportUnusedFallthroughComment": true }],
+    "no-fallthrough": ["warn", { "commentPattern": "fallthrough", "reportUnusedFallthroughComment": true }],
     "no-inner-declarations": "warn",
     "no-lonely-if": "warn",
     "no-loop-func": "warn",
@@ -402,7 +405,6 @@
   },
   "settings": {
     "jsx-a11y": {
-      "polymorphicPropName": null,
       "components": {},
       "attributes": {}
     },
@@ -411,8 +413,7 @@
     },
     "react": {
       "formComponents": [],
-      "linkComponents": [],
-      "version": null
+      "linkComponents": []
     },
     "jsdoc": {
       "ignorePrivate": false,
